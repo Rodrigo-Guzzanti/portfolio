@@ -1,0 +1,134 @@
+.page {
+  position: relative;
+  min-height: 100vh;
+  background: var(--page-bg);
+  color: var(--text-primary);
+}
+
+.header {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 20;
+  padding: var(--page-pad-y) var(--page-pad-x);
+  pointer-events: none;
+}
+
+.nav {
+  pointer-events: auto;
+}
+
+.wall {
+  width: 100vw;
+  margin-left: calc(50% - 50vw);
+}
+
+.group {
+  position: relative;
+  scroll-margin-top: 5rem;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0;
+}
+
+.photoButton {
+  position: relative;
+  display: block;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.imageFrame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--surface-muted);
+}
+
+.image {
+  object-fit: cover;
+  transition: transform var(--transition-base), filter var(--transition-fast), opacity var(--transition-fast);
+}
+
+.photoButton:hover .image,
+.photoButton:focus-visible .image {
+  transform: scale(1.018);
+  opacity: 0.98;
+  filter: saturate(0.96);
+}
+
+.photoButton:focus-visible {
+  z-index: 2;
+  outline: 2px solid rgba(255, 255, 255, 0.92);
+  outline-offset: -2px;
+}
+
+.overlayWrap {
+  position: absolute;
+  inset-inline: 0;
+  top: var(--overlay-position, 50%);
+  z-index: 3;
+  display: flex;
+  justify-content: center;
+  padding-inline: var(--page-pad-x);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.overlay {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  padding: 0.85rem 1.4rem;
+  border: 1px solid rgba(255, 255, 255, 0.32);
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.42);
+  color: var(--text-primary);
+  font-size: var(--ui-font-size);
+  font-weight: 400;
+  letter-spacing: var(--ui-letter-spacing);
+  line-height: 1;
+  text-align: center;
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+@media (min-width: 700px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1440px) {
+  .grid {
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 699px) {
+  .header {
+    padding-bottom: 1.2rem;
+  }
+
+  .overlayWrap {
+    padding-inline: 20px;
+  }
+
+  .overlay {
+    padding: 0.72rem 1.05rem;
+    font-size: 0.88rem;
+  }
+}

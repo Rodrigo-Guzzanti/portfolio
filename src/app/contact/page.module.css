@@ -1,0 +1,155 @@
+.page {
+  position: relative;
+  min-height: 100vh;
+  background: #101010;
+  color: var(--surface-raised);
+  overflow: hidden;
+}
+
+.backgroundWrap {
+  position: absolute;
+  inset: 0;
+}
+
+.background {
+  object-fit: cover;
+  object-position: center 34%;
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  background:
+    linear-gradient(90deg, rgba(12, 12, 10, 0.46) 0%, rgba(12, 12, 10, 0.24) 38%, rgba(12, 12, 10, 0.18) 100%),
+    linear-gradient(180deg, rgba(12, 12, 10, 0.2) 0%, rgba(12, 12, 10, 0.32) 100%);
+}
+
+.frame {
+  position: relative;
+  z-index: 1;
+  min-height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr;
+  padding: var(--page-pad-y) var(--page-pad-x);
+}
+
+.header {
+  width: min(100%, var(--page-max-width));
+  margin: 0 auto;
+}
+
+.nav {
+  width: 100%;
+}
+
+.nav :global(.link) {
+  color: rgba(249, 249, 249, 0.92);
+}
+
+.nav :global(.link::after) {
+  background-color: rgba(249, 249, 249, 0.92);
+}
+
+.nav :global(.link:hover),
+.nav :global(.active) {
+  color: #ffffff;
+}
+
+.content {
+  width: min(100%, var(--page-max-width));
+  margin: 0 auto;
+  display: grid;
+  align-items: center;
+}
+
+.card {
+  width: min(100%, 31rem);
+  margin-left: auto;
+  margin-right: clamp(0rem, 5vw, 4rem);
+  margin-top: clamp(4rem, 8vh, 7rem);
+  background: rgba(249, 249, 249, 0.94);
+  color: var(--text-primary);
+  border: 1px solid rgba(249, 249, 249, 0.24);
+}
+
+.cardInner {
+  display: grid;
+  gap: var(--space-xl);
+  padding: clamp(1.6rem, 4vw, 2.8rem);
+}
+
+.title {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: clamp(2.2rem, 5vw, 3.6rem);
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.contactList {
+  display: grid;
+  gap: var(--space-sm);
+}
+
+.contactLink {
+  width: fit-content;
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  font-weight: 400;
+  letter-spacing: var(--ui-letter-spacing);
+  line-height: 1.3;
+  padding-bottom: 0.15rem;
+  border-bottom: 1px solid transparent;
+  transition: opacity var(--transition-base), border-color var(--transition-base);
+}
+
+.contactLink:hover,
+.contactLink:focus-visible {
+  opacity: 0.7;
+  border-color: currentColor;
+}
+
+.availability {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: var(--ui-font-size);
+  letter-spacing: var(--ui-letter-spacing);
+  line-height: 1.5;
+}
+
+@media (max-width: 900px) {
+  .background {
+    object-position: center center;
+  }
+
+  .scrim {
+    background:
+      linear-gradient(180deg, rgba(12, 12, 10, 0.28) 0%, rgba(12, 12, 10, 0.42) 100%);
+  }
+
+  .content {
+    align-items: end;
+    padding-bottom: 1rem;
+  }
+
+  .card {
+    margin-right: 0;
+    margin-left: 0;
+    margin-top: 2rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .frame {
+    padding-bottom: 20px;
+  }
+
+  .card {
+    width: min(100%, 26rem);
+  }
+
+  .cardInner {
+    gap: var(--space-lg);
+  }
+}

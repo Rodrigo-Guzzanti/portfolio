@@ -1,0 +1,110 @@
+/* src/app/page.module.css */
+
+.container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  height: 100vh;
+}
+
+.nav {
+  padding: var(--page-pad-y) var(--page-pad-x);
+  box-sizing: border-box;
+  position: absolute;
+  top: 0;
+  width: calc(100% - (var(--page-pad-x) * 2));
+}
+
+/* Contenedor derecho */
+.rightContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 var(--page-pad-x);
+  position: relative; /* Permite posicionar el nav absolutamente */
+}
+
+
+/* Imagen principal */
+.imageContainer {
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.placeholderImage {
+  width: 90%;
+  height: 90%;
+  background: url('/images/placeholder.jpg') center center / cover no-repeat;
+}
+
+/* Texto de bienvenida */
+.welcomeText {
+  width: 500px; /* Ancho fijo para el bloque de texto */
+  margin-left: calc(50% - 150px); /* Centra el bloque restando la mitad del ancho */
+  text-align: left; /* Alinea el texto dentro del bloque a la izquierda */
+}
+
+.welcomeText p {
+  font-size: 2rem;
+  margin: 0;
+}
+
+.welcomeText h1 {
+  font-size: 4rem;
+  font-weight: bold;
+  margin: 0;
+  line-height: 1.2;
+}
+
+/* src/app/page.module.css */
+
+.imageContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.carouselImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: opacity var(--transition-fast), filter var(--transition-fast);
+}
+
+@media (max-width: 900px) {
+  .container {
+    grid-template-columns: 1fr;
+    min-height: 100vh;
+    height: auto;
+  }
+
+  .imageContainer {
+    min-height: 52vh;
+  }
+
+  .rightContainer {
+    min-height: 48vh;
+    padding-top: 5.5rem;
+    padding-bottom: 3rem;
+  }
+
+  .welcomeText {
+    width: min(100%, 500px);
+    margin-left: 0;
+  }
+
+  .welcomeText p {
+    font-size: 1.4rem;
+  }
+
+  .welcomeText h1 {
+    font-size: clamp(2.6rem, 9vw, 4rem);
+  }
+}

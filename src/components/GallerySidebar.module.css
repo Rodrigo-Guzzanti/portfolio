@@ -1,0 +1,54 @@
+.sidebar {
+  position: sticky;
+  top: var(--page-pad-y);
+  align-self: start;
+  padding-right: 1.5rem;
+}
+
+.list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.link {
+  display: inline-block;
+  position: relative;
+  text-decoration: none;
+  color: var(--text-muted);
+  font-size: var(--ui-font-size);
+  font-weight: 400;
+  letter-spacing: var(--ui-letter-spacing);
+  padding-bottom: 5px;
+  transition: color var(--transition-base);
+}
+
+.link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--line-strong);
+  transition: width var(--transition-base);
+}
+
+.link:hover,
+.active {
+  color: var(--line-strong);
+}
+
+.link:hover::after,
+.active::after {
+  width: 100%;
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    position: static;
+    padding: 0;
+  }
+}

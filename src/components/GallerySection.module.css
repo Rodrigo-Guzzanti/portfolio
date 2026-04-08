@@ -1,0 +1,70 @@
+.section {
+  padding-bottom: 4.25rem;
+  scroll-margin-top: 5rem;
+}
+
+.header {
+  margin-bottom: 1rem;
+}
+
+.sectionHandle {
+  margin: 0;
+  font-size: var(--ui-font-size);
+  line-height: 1.3;
+  font-weight: 400;
+  color: var(--text-primary);
+  letter-spacing: var(--ui-letter-spacing);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.9rem;
+}
+
+.photoButton {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  cursor: pointer;
+  background: transparent;
+}
+
+.imageFrame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--surface-muted);
+}
+
+.image {
+  object-fit: cover;
+  transition: transform var(--transition-base), opacity var(--transition-base), filter var(--transition-fast);
+}
+
+.photoButton:hover .image,
+.photoButton:focus-visible .image {
+  transform: scale(1.015);
+  opacity: 0.97;
+  filter: saturate(0.98);
+}
+
+.photoButton:focus-visible {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.95rem;
+  }
+}
+
+@media (min-width: 1200px) {
+  .grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1rem;
+  }
+}

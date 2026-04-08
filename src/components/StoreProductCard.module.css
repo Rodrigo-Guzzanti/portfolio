@@ -1,0 +1,77 @@
+.card {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.imageWrap {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  background: var(--surface-muted);
+}
+
+.image {
+  object-fit: cover;
+  transition: transform var(--transition-base), opacity var(--transition-base), filter var(--transition-fast);
+}
+
+.card:hover .image {
+  transform: scale(1.015);
+  opacity: 0.97;
+  filter: saturate(0.98);
+}
+
+.content {
+  display: grid;
+  gap: var(--space-md);
+}
+
+.meta {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--space-sm);
+  align-items: baseline;
+}
+
+.type,
+.price {
+  margin: 0;
+  font-size: var(--ui-font-size);
+  letter-spacing: var(--ui-letter-spacing);
+}
+
+.type {
+  color: var(--text-muted);
+}
+
+.price {
+  color: var(--text-primary);
+}
+
+.copy {
+  display: grid;
+  gap: var(--space-xs);
+}
+
+.title {
+  margin: 0;
+  color: var(--text-primary);
+  font-size: 1.15rem;
+  font-weight: 400;
+  line-height: 1.3;
+}
+
+.description {
+  color: var(--text-muted);
+  font-size: var(--body-font-size);
+  line-height: var(--body-line-height);
+}
+
+@media (max-width: 700px) {
+  .meta {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-2xs);
+  }
+}

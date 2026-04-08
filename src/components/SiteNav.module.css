@@ -1,0 +1,45 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.link {
+  position: relative;
+  color: var(--text-primary);
+  text-decoration: none;
+  font-size: var(--ui-font-size);
+  font-weight: 400;
+  letter-spacing: var(--ui-letter-spacing);
+  padding-bottom: 5px;
+  transition: color var(--transition-base);
+}
+
+.link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--line-strong);
+  transition: width var(--transition-base);
+}
+
+.link:hover,
+.active {
+  color: var(--line-strong);
+}
+
+.link:hover::after,
+.active::after {
+  width: 100%;
+}
+
+@media (max-width: 700px) {
+  .nav {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 0.8rem 1.35rem;
+  }
+}
