@@ -15,8 +15,7 @@ export default function Shop() {
         <div className={`page-content ${styles.layout}`}>
           <section className={styles.intro}>
             <div className="editorial-stack">
-              <p className="editorial-kicker">Cosas</p>
-              <h1 className="editorial-title">Ediciones y piezas</h1>
+              <h1 className="editorial-title">Cosas</h1>
             </div>
 
             <p className={`editorial-lead ${styles.lead}`}>

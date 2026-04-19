@@ -22,6 +22,26 @@ export const gallery = [
     ]),
   },
 
+        {
+    id:"chiesa___",
+    title: "Chiesa",
+    handle: "@chiesa___",
+    photos: mapPhotos("Chiesa", [
+      "/images/gallery/chiesa___/chiesa_01.webp",
+      "/images/gallery/chiesa___/chiesa_02.webp",
+      "/images/gallery/chiesa___/chiesa_04.webp",
+      "/images/gallery/chiesa___/chiesa_05.webp",
+      "/images/gallery/chiesa___/chiesa_06.webp",
+      "/images/gallery/chiesa___/chiesa_07.webp",
+      "/images/gallery/chiesa___/chiesa_08.webp",
+      "/images/gallery/chiesa___/chiesa_09.webp",
+      "/images/gallery/chiesa___/chiesa_10.webp",
+      "/images/gallery/chiesa___/chiesa_11.webp",
+      "/images/gallery/chiesa___/chiesa_12.webp",
+      "/images/gallery/chiesa___/chiesa_13.webp",
+    ]),
+  },
+
       {
     id: "puchetapaz",
     title: "Pucheta Paz",
@@ -67,6 +87,22 @@ export const gallery = [
       "/images/gallery/fabriieraci/fabrizio-ieraci-s-09.webp",
       "/images/gallery/fabriieraci/fabrizio-ieraci-s-10.webp",
       "/images/gallery/fabriieraci/fabrizio-ieraci-s-11.webp",
+    ]),
+  },
+
+  {
+    id: "solbiribin",
+    title: "Sol Biribin",
+    handle: "@solbiribin",
+    photos: mapPhotos("Sol Biribin", [
+      "/images/gallery/solbiribin/solbiribin-061.webp",
+      "/images/gallery/solbiribin/solbiribin-087.webp",
+      "/images/gallery/solbiribin/solbiribin-003.webp",
+      "/images/gallery/solbiribin/solbiribin-004.webp",
+      "/images/gallery/solbiribin/solbiribin-005.webp",
+      "/images/gallery/solbiribin/solbiribin-006.webp",
+      "/images/gallery/solbiribin/solbiribin-007.webp",
+      "/images/gallery/solbiribin/solbiribin-008.webp",
     ]),
   },
 
