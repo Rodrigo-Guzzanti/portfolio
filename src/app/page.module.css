@@ -7,11 +7,11 @@
 }
 
 .nav {
-  padding: var(--page-pad-y) var(--page-pad-x);
   box-sizing: border-box;
   position: absolute;
-  top: 0;
+  top: var(--page-pad-y);
   width: calc(100% - (var(--page-pad-x) * 2));
+  z-index: 2;
 }
 
 /* Contenedor derecho */

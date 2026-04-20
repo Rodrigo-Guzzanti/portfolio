@@ -4,7 +4,7 @@ import styles from "./SiteNav.module.css";
 const NAV_ITEMS = [
   { href: "/", label: "Inicio" },
   { href: "/gallery", label: "Galería" },
-  { href: "/shop", label: "Tienda" },
+  { href: "/shop", label: "Cosas" },
   { href: "/contact", label: "Contacto" },
 ];
 
@@ -22,8 +22,8 @@ export default function SiteNav({
       {items.map((item) => {
         const isActive = item.href === currentPath;
         const linkClassName = isActive
-          ? `${styles.link} ${styles.active}`
-          : styles.link;
+          ? `${styles.link} ${styles.active} link active`
+          : `${styles.link} link`;
 
         return (
           <Link key={item.href} href={item.href} className={linkClassName}>

@@ -8,7 +8,7 @@ import SiteNav from "../components/SiteNav";
 export default function Home() {
   const navItems = [
     { href: "/gallery", label: "Galería" },
-    { href: "/shop", label: "Tienda" },
+    { href: "/shop", label: "Cosas" },
     { href: "/contact", label: "Contacto" },
   ];
 

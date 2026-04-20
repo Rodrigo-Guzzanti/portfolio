@@ -6,15 +6,44 @@
 }
 
 .header {
-  position: absolute;
+  position: fixed;
   inset: 0 0 auto;
   z-index: 20;
   padding: var(--page-pad-y) var(--page-pad-x);
   pointer-events: none;
 }
 
-.nav {
+.nav.nav {
+  width: min(100%, var(--page-max-width));
+  margin: 0 auto;
+  border: 0;
+  background: transparent;
+  box-shadow: none;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   pointer-events: auto;
+}
+
+.nav :global(.link) {
+  color: #ffffff;
+  mix-blend-mode: difference;
+  text-shadow: 0 1px 2px rgba(12, 12, 10, 0.18);
+}
+
+.nav :global(.link::after) {
+  background-color: currentColor;
+}
+
+.nav :global(.link:hover),
+.nav :global(.active) {
+  color: #ffffff;
+}
+
+@supports not (mix-blend-mode: difference) {
+  .nav :global(.link) {
+    color: rgba(255, 255, 255, 0.96);
+    text-shadow: 0 1px 3px rgba(12, 12, 10, 0.42);
+  }
 }
 
 .wall {

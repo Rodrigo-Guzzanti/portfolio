@@ -13,7 +13,7 @@ export default function Contact() {
     <main className={styles.page}>
       <div className={styles.backgroundWrap}>
         <Image
-          src="/images/index/purefioroni-08.webp"
+          src="/images/contact/rg-profile.jpg"
           alt="Editorial portrait background"
           fill
           priority

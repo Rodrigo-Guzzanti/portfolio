@@ -80,6 +80,9 @@ select {
 }
 
 .page-header {
+  position: sticky;
+  top: var(--page-pad-y);
+  z-index: 30;
   margin-bottom: var(--space-2xl);
 }
 
